@@ -1,1 +1,2 @@
-"Nathan Ngo" 
+Nathan Ngo
+ngona@oregonstate.edu
